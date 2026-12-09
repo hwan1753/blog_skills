@@ -19,9 +19,10 @@
 cp -R blog-write ~/.claude/skills/
 ```
 
-설치한 뒤 `SKILL.md` 「개요」의 예시 블로그 이름 `도토리`를 자기 블로그 이름으로 바꾼다.
+설치한 뒤 `SKILL.md` 「개요」의 예시 블로그 이름 `도토리`를 자기 블로그 이름으로 바꾼다. 날씨 안부 지역(기본 `서울`)도 같은 곳에서 바꾼다.
 
 ### 필요한 것
 
 - `python3`, `curl`
 - macOS 기본 도구 `sips`, `qlmanage`, `mdls` (사진·영상 처리)
+- 인터넷 연결: 인사 뒤 날씨 안부에 쓸 최근 날씨를 [Open-Meteo](https://open-meteo.com)(API 키 없음)에서 조회한다
